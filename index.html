@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+    /*    Оператор switch
+    let a = 5-3;
+        switch (a) {
+            case 1:
+                alert('Не хватает');
+                break;
+            case 3:
+                alert('Много');
+                break;
+            case 2:
+                alert('Попал в точку');
+                break;
+        
+            default:
+                alert('Ничего не подошло');
+                break;
+        }    */
+       
+
+        /*
+        function showHi (){
+
+            alert("Hi")
+        }
+        showHi();     */
+
+
+        /*
+        let x=2;
+        let y=3;
+        function sum(a,b){
+            return a+b
+        }
+        let z= sum(x,y)
+        alert(z)     
+        */
+
+        //Для пользователя программа загадала число в диапазоне от 0 до 10, пользователь его отгадывает, при этом программа после каждой попытки подсказывает больше или меньше от загаданного в случае неверного ответа.
+        //Ограничить пользователя 3мя попытками
+        /*
+        let a = +prompt("Загадано число от 0 до 10, попробуй угадай, у тебя 3 попытки.")
+        let b = 7
+        let popytka = 3
+        loop(a,b)
+        function loop(equal,num){
+            if(equal < num ){
+                alert("Загаданное число больше")
+                let c = +prompt("Попробуй еще раз")
+                loop(c,b)
+            } else if (equal > num){
+                alert("Загаданное число меньше")
+                let c = +prompt("Попробуй еще раз")
+                loop(c,b)
+            } else {
+                alert("Правильно")
+            }
+        }
+        loop(a,b)
+        */
+        //       ИЛИ
+
+    /*
+        let zag = 5
+        let i = 3
+        alert("Отгадай число в диапазоне от 0 до 10, у тебя 3 попытки")
+        let otv = +prompt(`Попытка${i}-я попытка, введите число`)
+
+        uslovie(otv,zag)
+        
+
+        function uslovie (x,y){
+            if(x==y){
+                alert('Угадал')
+            }
+            else{
+                popitca(x)
+            }
+
+        }
+        function popitca(m){
+            if(i!=1){
+                i--
+                 if(m>zag){
+                    alert("Не угадал, Загаданное число меньше")
+                }else{
+                    alert("Не угадал, Загаданное число больше")
+                }
+
+                alert(`Попытка ${i}-я попытка`)
+               
+                let neug = +prompt(`введите новое число`)
+                uslovie(neug,zag)
+
+            } else {
+                alert(`Попытки закончились, правильный ответ ${zag}`)
+            }
+        }
+    */
+
+    /*
+    let a = 0
+    while(a<5){
+        alert(a)
+        a++
+    }
+        
+    let b = 0
+    do {
+        alert(b)
+        b++
+    } while(a<5)
+
+    for(let c = 0; c<5; c++){
+        alert(c)
+    }
+    */
+
+    /*МАССИВЫ
+    let fruct = ['Яблоко', 'банан', 'груша']
+
+    console.log(fruct[0])
+    console.log(fruct[2])
+    fruct[1] = 'слива'
+    console.log(fruct.length)
+
+    fruct.push('банан')    //добавляет в конец массива элемент
+    console.log(fruct)
+    fruct.pop()            //удаляет последний элемент массива
+
+    //shift - удаляет первый элемент
+    //unshift - добавление элемента в начало
+    */
+
+    /*
+    let fruct = ['Яблоко', 'банан', 'груша']
+    fruct.splice(1,1, "абрикос", "виноград")     //начиная с 1 элемента массива удалить 1 элемент
+    console.log(fruct)
+    */
+
+   //let cars = [{name:"Lada",type:"sedan",color:"baklagan"}, {name:"Mersedes",type:"sedan",color:"red"}]
+
+   /*
+   let person = {
+    name: "Иван",
+    age: 30,
+    isStudent: false
+    hobbies: ["футбол","чтение"],
+    sayHello: function(){
+        console.log("Привет!!!")
+    }
+   }
+
+   person.city = "Москва"
+   person.age = 31
+   
+   delete person.isStudent
+   console.log(person)
+   */
+
+   /*
+   let users = [
+        {name:"Ivan", age:30}
+        {name:"Mary", age:25}
+        {name:"Pavel", age:28}
+   ]
+   console.log(users[0])
+   console.log(users[1],name)
+
+   user[2].age=30
+   console.log(users[2].age)
+
+   users.push({name:"Anna", age:19})
+   */
+  
+   
+
+
+   /*
+    let users = [
+        {name:"Ivan", age:30}
+        {name:"Mary", age:25}
+        {name:"Pavel", age:28}
+   ]
+   let name = users.map(user => user.name)   //каждый объект из users будет выбирать
+   console.log(name)
+
+   let found = users.find(x=>x.name=="Pavel")
+   console.log(found)
+
+   let ad = users.filter(y=>y.age >= 25)
+   console.log(ad)
+*/
+
+
+
+//КЛАССЫ
+class Person{
+    constructor(name,age){
+
+        this.name=name;
+        this.age=age
+    }
+    sayHello(){
+        console.log(`Hi, I am ${this.name}`)
+    }
+}
+
+let user = new Person("Ilya",18)
+console.log(user);
+
+user.sayHello()
+
+        
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
